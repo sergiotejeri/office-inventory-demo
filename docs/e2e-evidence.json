@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-05T02:12:49.7596540+01:00",
+  "result": "PASS",
+  "scope": "independent office supplies demo",
+  "postgresVersion": "16.16",
+  "kafkaVersion": "4.4.0",
+  "migration": "1 - inventory",
+  "http": {
+    "read": 14,
+    "removed": 14,
+    "created": 12,
+    "publishStatus": 204,
+    "added": 17,
+    "sku": "PAPER-501ca815",
+    "postgres": "PAPER-501ca815|14"
+  },
+  "brokerEvent": {
+    "sku": "PAPER-501ca815",
+    "quantity": 14,
+    "occurredAt": "2026-12-05T01:12:26.056593200Z"
+  },
+  "limitations": "One nominal end-to-end flow. No exactly-once, multi-instance concurrency or production claim."
+}
